@@ -1,0 +1,27 @@
+# 运行时生成的东西：数据、日志、进程号、缓存
+data/
+logs/
+theme/
+waifu/
+__pycache__/
+*.pyc
+
+# 这三样是「本机状态」，绝不能进仓库
+.datadir
+.pid
+.instance
+
+# 凭证与签名：私钥、授权、发布签名
+license.json
+private_key.json
+.build_sign
+public_key.json
+.clients.json
+.admin_password
+.admin_session
+.csrf_secret
+
+# 备份与临时
+*.bak
+*.tmp
+backups/
